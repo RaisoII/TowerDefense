@@ -1,15 +1,16 @@
-# Tower Defense (Unity 2D)
+# Tower Defense (Unity)
 
-Videojuego de estrategia **Tower Defense** desarrollado en **Unity**, con ambientación gauchesca y bonaerese.
+A 2D **Tower Defense** strategy game built in **Unity (URP)** and **C#**, featuring a folkloric *Gaucho* theme.
 
 **[Jugar en itch.io] https://raiso-ii.itch.io/defensa-bonaerense**
 
 <img width="1366" height="768" alt="cap1" src="https://github.com/user-attachments/assets/8ea39e7c-fd9a-4919-8e87-6df957a0fdb7" />
 
-## Características
-* **Defensa y tropas:** Torres con tiro parabólico, cuarteles y control táctico de unidades cuerpo a cuerpo.
-* **Sistema de oleadas y economía:** Generación progresiva de enemigos y gestión de recursos en partida.
+## Key Features
+* **Structures & Troop Control:** Ranged towers with parabolic projectile trajectories, barracks, and tactical melee squad positioning.
+* **Wave & Economy Systems:** Progressive enemy wave spawning and in-game resource management.
+* **Built-in Level Editor:** Interactive grid editor (`EditionMode`) with **JSON** map serialization and loading.
 
-## Tecnologías
-* Unity
+## Tech Stack
+* Unity (Universal Render Pipeline - 2D)
 * C#
